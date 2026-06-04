@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Journal d'athlète</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 20px 80px;
+      line-height: 1.6;
+      color: #1a1a1f;
+    }
+    h1 { font-size: 28px; margin-bottom: 4px; }
+    h2 { font-size: 18px; margin-top: 32px; }
+    .meta { color: #6a6a72; font-size: 14px; }
+    code { background: #f2f2f4; padding: 2px 6px; border-radius: 4px; }
+    a { color: #1366d6; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #f4f2ee; background: #0b0b0d; }
+      .meta { color: #7e7c82; }
+      code { background: #1a1a1f; }
+      a { color: #7da9e8; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Journal d'athlète · iOS / Android app</p>
+  <p class="meta">Last updated: June 4, 2026</p>
+
+  <h2>1. Summary</h2>
+  <p>
+    <strong>Journal d'athlète does not collect any personal data.</strong>
+    The application runs entirely on your device. No data is sent to any
+    server, to the developer, or to any third party. There is no user
+    account, no analytics, no advertising tracker, and no third-party SDK
+    that measures audience or behavior.
+  </p>
+
+  <h2>2. Data you enter in the app</h2>
+  <p>
+    The information you enter (training sessions, sleep, meals, hydration,
+    body weight, mood / energy states, heart rate) is stored exclusively
+    in a local SQLite database, inside the app sandbox on your device.
+    This data:
+  </p>
+  <ul>
+    <li>never leaves your device;</li>
+    <li>is not transmitted to the developer;</li>
+    <li>is not backed up to any remote server;</li>
+    <li>is permanently deleted when you uninstall the application.</li>
+  </ul>
+
+  <h2>3. System permissions used</h2>
+  <h3>3.1 Local notifications</h3>
+  <p>
+    The app schedules local notifications (morning, noon, evening,
+    hydration reminders). These are triggered by your device's operating
+    system. No remote push notifications are used — no Apple Push
+    Notification service, Firebase, or similar service is contacted.
+  </p>
+
+  <h3>3.2 Bluetooth (heart-rate sensors)</h3>
+  <p>
+    With your permission, the app can connect to a heart-rate chest strap
+    or connected watch that broadcasts the standard GATT
+    <em>Heart Rate Service</em> profile (UUID <code>0x180D</code>) to read
+    your heart rate during a workout.
+  </p>
+  <ul>
+    <li>
+      The connection is strictly local (direct Bluetooth between your
+      device and the sensor);
+    </li>
+    <li>
+      Heart-rate data is stored locally with the corresponding workout and
+      is never transmitted to any third party;
+    </li>
+    <li>
+      The Bluetooth identifier of the last-connected device is stored
+      locally for quick reconnection — it does not leave your device.
+    </li>
+  </ul>
+
+  <h2>4. Data export / import</h2>
+  <p>
+    The app provides a manual JSON export and import. When you trigger an
+    export, the file is generated on your device and you alone are
+    responsible for it (sharing, backup, deletion). The developer has no
+    access to this file.
+  </p>
+
+  <h2>5. Children</h2>
+  <p>
+    The app is not specifically directed to children under 13. Since no
+    data is collected, no child data is gathered or processed.
+  </p>
+
+  <h2>6. Changes to this policy</h2>
+  <p>
+    Any change to this policy will be published on this page together
+    with an app update. The "Last updated" date at the top of this page
+    indicates the version in force.
+  </p>
+
+  <h2>7. Contact</h2>
+  <p>
+    For any question regarding this privacy policy:
+    <a href="mailto:romain.insep@gmail.com">romain.insep@gmail.com</a>.
+  </p>
+
+  <h2>8. GDPR</h2>
+  <p>
+    Since no data is transmitted to or processed by the developer, no
+    processing operation under GDPR is carried out. Data remains on your
+    device, under your sole control (view, edit, delete directly from
+    the app).
+  </p>
+
+  <p class="meta" style="margin-top:48px">— End of policy.</p>
+</body>
+</html>
